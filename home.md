@@ -1,1 +1,1 @@
-http://me2.do/FE6Asp7y
+![Ally Project](http://allyskitchen.com/wp-content/uploads/2012/08/ALLY-LOGO-FINAL.png)
