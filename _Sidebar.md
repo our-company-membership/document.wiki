@@ -2,4 +2,4 @@
 - [[ 회의록 | 회의록 ]]
 
 ### 자료
-- [[ UI 레퍼런스 : 이윤택 | UI 레퍼런스 : 이윤택 ]]
+- [[ UI Reference | UI Reference ]]
