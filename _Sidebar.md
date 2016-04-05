@@ -1,6 +1,6 @@
  - [[ 회의록 | 회의록 ]]
  - [[ 설계 | 설계 ]]
- - [Admin Page](http://10.113.217.214:9001/ally/admin/main)
 
 ***
+ - [Admin Page](http://10.113.217.214:9001/ally/admin/main)
  - [[ 참고자료 | 참고자료 ]]
